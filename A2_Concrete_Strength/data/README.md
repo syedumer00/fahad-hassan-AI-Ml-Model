@@ -1,0 +1,1 @@
+UCI Concrete Compressive Strength, ID 165, is fetched by the notebook with ucimlrepo. Source: https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength . Citation: Yeh (1998), Cement and Concrete Research, 28(12), 1797–1808. No dataset file is stored in this repository.
