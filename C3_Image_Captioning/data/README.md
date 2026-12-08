@@ -1,0 +1,1 @@
+Download Flickr8k from https://www.kaggle.com/datasets/adityajn105/flickr8k and extract images plus caption annotations in Colab. The notebook expects 8,091 images with five captions each and uses an image-level 6,000/1,000/1,091 split. Keep caches/checkpoints outside GitHub.
