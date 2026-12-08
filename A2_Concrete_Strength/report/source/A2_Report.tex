@@ -1,0 +1,19 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath,url}
+\title{A2: Predicting Concrete Compressive Strength}
+\author{\IEEEauthorblockN{Fahad Hassan}\IEEEauthorblockA{Roll No. 70177864, BS Robotics \& AI, Section C\\University of Lahore\\Repository: \url{https://github.com/syedumer00/fahad-hassan-AI-Ml-Model}}}
+\begin{document}\maketitle
+\begin{abstract}Concrete strength prediction from mix proportions and curing age is a nonlinear regression problem. Replace placeholders with measured notebook results only.\end{abstract}
+\section{Introduction}State motivation, approach and measured main finding.
+\section{Problem Statement}Define eight inputs, MPa target and RMSE/MAE/R2 metrics.
+\section{Dataset Used}Describe UCI Concrete Compressive Strength (ID 165), source and citation.
+\section{Dataset Statistics}Report sample count, missingness, 80/20 split and EDA table/figure.
+\section{Methodology}Describe Linear Regression, Polynomial+Ridge, Random Forest and MLP; seed 42; 5-fold CV on training only; report tuned parameters.
+\section{Results and Analysis}Insert test MAE, RMSE, R2 and CV RMSE mean±std; predicted-vs-actual and residual plots; discuss engineered features and largest errors.
+\section{Conclusion}Summarise measured performance and limitations.
+\section*{AI Use Disclosure}AI assistance supported planning, code drafting and documentation. The student must review, run and understand all code. All reported results and conclusions must be generated and verified by the student.
+\begin{thebibliography}{9}
+\bibitem{r0}I.-C. Yeh, Modeling of strength of high-performance concrete using artificial neural networks, Cement and Concrete Research, 1998.
+\bibitem{r1}UCI ML Repository, Concrete Compressive Strength, ID 165. https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
+\end{thebibliography}
+\end{document}
