@@ -1,0 +1,1 @@
+Download the Women's E-Commerce Clothing Reviews CSV from https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews and upload to Colab. The notebook excludes Recommended IND to prevent leakage. Do not commit the CSV.
