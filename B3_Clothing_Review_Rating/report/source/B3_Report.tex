@@ -1,0 +1,18 @@
+\documentclass[conference]{IEEEtran}
+\usepackage{graphicx,booktabs,amsmath,url}
+\title{B3: Predicting Star Ratings of E-Commerce Clothing Reviews}
+\author{\IEEEauthorblockN{Fahad Hassan}\IEEEauthorblockA{Roll No. 70177864, BS Robotics \& AI, Section C\\University of Lahore\\Repository: \url{https://github.com/syedumer00/fahad-hassan-AI-Ml-Model}}}
+\begin{document}\maketitle
+\begin{abstract}This study predicts five-star clothing-review ratings from text and structured metadata. Replace placeholders with measured notebook results only.\end{abstract}
+\section{Introduction}Explain use case and measured main finding.
+\section{Problem Statement}Input review text and metadata; output ordinal rating 1–5; primary metric macro-F1.
+\section{Dataset Used}Describe Kaggle Women's E-Commerce Clothing Reviews. Explain exclusion of Recommended IND due to leakage.
+\section{Dataset Statistics}Report clean sample counts, missingness, rating distribution and stratified 70/15/15 split.
+\section{Methodology}Describe TF-IDF Logistic Regression, Linear SVM, structured Random Forest, class weighting and training-only preprocessing.
+\section{Results and Analysis}Insert test accuracy, macro/weighted F1, per-class recall, ordinal MAE, confusion matrix, same-test ablation and 3-class comparison. Discuss three misclassified examples.
+\section{Conclusion}Summarise measured ablation and business implications.
+\section*{AI Use Disclosure}AI assistance supported planning, code drafting and documentation. The student must review, run and understand all code. All reported results and conclusions must be generated and verified by the student.
+\begin{thebibliography}{9}
+\bibitem{r0}N. Nicapotato, Women's E-Commerce Clothing Reviews, Kaggle. https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
+\end{thebibliography}
+\end{document}
